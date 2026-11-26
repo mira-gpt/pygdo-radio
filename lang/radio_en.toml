@@ -1,1 +1,3 @@
 module_radio = "Radio"
+mt_radio_recordings = "Recordings"
+md_radio_recordings = "Browse radio recordings."
